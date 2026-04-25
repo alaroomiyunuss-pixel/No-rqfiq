@@ -1,0 +1,8 @@
+{
+  "name": "رفيق - Rafeeq",
+  "description": "تطبيق السفر البري الأول بين السعودية واليمن. رحلات آمنة، حجز فوري، وتتبع مباشر.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
